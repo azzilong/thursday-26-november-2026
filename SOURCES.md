@@ -1,20 +1,20 @@
 # Sources — Thursday 26 November 2026
 
-Wires read up to **01:00 UTC, Thursday 26 November 2026**. The competition
+Wires read up to **05:00 UTC, Thursday 26 November 2026**. The competition
 leaderboard was empty at build time (0 rows), so the story set was built from
 independent multi-source wire research instead of a leaderboard consensus.
 
-Dating rule used: a story counts if it happened, or was first reported, on
-26 November 2026 in any time zone — in practice the Thursday editions
-worldwide, which carry the late Wednesday 25 November reports from the
-Americas alongside the Thursday morning reports from Asia and Europe. Stories
-first reported on 24 November or earlier are listed under DATE CHECK below
-and were left out.
+Dating rule used (revised): the three leads are pegged to 26 November 2026
+itself — the Macy's parade postponement (Thanksgiving Day), the 26/11
+anniversary + Constitution Day, and Gukesh–Sindarov Game 3. Stories first
+reported on 25 November (the tariff plan, the Shenzhou-24 docking, the Cairo
+tanker fire) are carried as mids, not leads. Stories first reported on
+24 November or earlier are listed under DATE CHECK below and were left out.
 
 Fields counted for the kicker (14): Politics, War, Diplomacy, Markets,
 Energy, Space & Science, Law, Disaster, Sport, Education, Labour, Trade,
-Weather, Security. Regions (9): Europe 9 · Middle East 3 · Africa 5 ·
-East Asia 2 · South & SE Asia 6 · N. America 7 · S. America 1 · Oceania 1 ·
+Weather, Security. Regions (9): Europe 10 · Middle East 3 · Africa 5 ·
+East Asia 2 · South & SE Asia 6 · N. America 6 · S. America 1 · Oceania 1 ·
 World & Space 1 (= 35).
 
 Timeline strip ("THURSDAY IN UTC"): the times are Wed 25 Nov UTC, the
@@ -28,41 +28,41 @@ docking (Spacefacts / Wikipedia); 10:03 AP News Summary 5:03 a.m. EST
 
 | # | Story | Source(s) | Badge |
 |---|-------|-----------|-------|
-| 1 | US ready to slap tariffs on China, EU + 14 others; headline rates 20–40%, hearing 25 Jan | AP (AP News Summary, 25 Nov); Reuters; BBC | CONFIRMED |
-| 2 | Shenzhou-24 launches; first Pakistani astronaut (Muhammad Zeeshan Ali) reaches Tiangong | AP (Jiuquan, 25 Nov); Reuters | OFFICIAL |
-| 3 | Fuel tanker fire on Cairo ring road kills 31, injures 21; 27 vehicles burn | Reuters (25 Nov); CNN; The Times | CONFIRMED |
-| 4 | RSF drone strikes kill 19 civilians in Blue Nile (Damazin); 5 hurt at Roseires dam | Reuters (25 Nov) via Emergency Lawyers | REPORTED |
-| 5 | Leaked Rosstat records: at least 490,334 Russian soldiers dead since 2022 | BBC Russian (25 Nov) | REPORTED |
-| 6 | North Korea expels Swiss envoy, orders office shut in 48 hours | AP (Seoul, 25 Nov); Reuters; BBC | CONFIRMED |
-| 7 | Israeli strike on Shati camp kills Hamas security chief Mohammad Majid Abu al-Ouf + wife + 2 daughters | AP Mideast roundup (25 Nov) | CONFIRMED |
-| 8 | Two Libyan naval officers die after Ukrainian drone hit on Russian warship in Benghazi | AP (Cairo, 25 Nov) | CONFIRMED |
-| 9 | Houthis claim strike on Ras Tanura refinery; Brent $91.46; Iran says tankers hit mines | AP roundup / News Talk Florida (25 Nov); Reuters | CLAIM |
-| 10 | AI rout: Nasdaq falls ~4%, S&P 500 −2.2%; global stocks mixed | AP (25 Nov) | CONFIRMED |
-| 11 | Bangladesh raises garment minimum wage 36% | Reuters-cited 26 Nov roundup (News word) | REPORTED |
-| 12 | Colombia marks 10 years since peace accord; UN warns commitments unfinished | UN News; Libre News 26 Nov edition | OFFICIAL |
-| 13 | Close-up images reveal stadium-sized crater on asteroid hit in planetary-defence test | BBC (26 Nov) | REPORTED |
-| 14 | US Army detonates 5-ton lead azide stockpile in Iowa | AP (25 Nov) | — |
-| 15 | Ukraine hits Savasleyka air base; five aircraft damaged | Reuters World News Summary (25 Nov) | — |
-| 16 | Russian strikes cut power in five Ukrainian regions | Reuters World News Summary (25 Nov) | — |
-| 17 | Ukraine drones hit Syzran plants; one killed in Samara | Reuters World News Summary (25 Nov) | — |
-| 18 | Poland proposes NATO weigh shooting down Russian missiles over Ukraine | Bloomberg (25 Nov) | — |
-| 19 | Zelenskyy to turn to US Congress if Trump peace bid fails by year-end | Bloomberg (25 Nov) | — |
-| 20 | Russian oil refining at 20-year low after hits on 18 refineries | Reuters via m.lamediterranee.eu (25 Nov) | — |
-| 21 | Melania Trump reunites nine more Ukrainian and Russian children with families | AP via m.lamediterranee.eu (25 Nov) | — |
-| 22 | Judges urge dropping Netanyahu bribery case | CNN; Globes (25 Nov) | — |
-| 23 | Ramaphosa wins court bid; impeachment report set aside | Reuters; Moneyweb (25 Nov) | — |
-| 24 | India gives Nepal ₹15,000 crore after Modi–Shah talks | 26 Nov India roundups (selfstudys) | — |
-| 25 | India marks Constitution Day; IITs add 6,000 tech seats | 26 Nov India roundups (selfstudys / Jagran Josh) | — |
-| 26 | Sheikh Hasina seeks return to Bangladesh on 16 December | 26 Nov roundups (selfstudys) | — |
-| 27 | ECOWAS approves regional security force roadmap for end-2027 | Reuters via m.lamediterranee.eu (25 Nov) | — |
-| 28 | Malaysia sues Google for $146m over YouTube posts | 26 Nov roundup (News Talk) | — |
-| 29 | Indonesia gold mine flood kills nine | 26 Nov roundup (News Talk) | — |
-| 30 | Australia and Solomon Islands sign landmark security pact | Libre News 26 Nov edition | — |
-| 31 | US consumer confidence hits near two-year high | Libre News 26 Nov edition | — |
-| 32 | US economy grows 4.3% in third quarter | BEA second estimate (25 Nov); Reuters | — |
-| 33 | Thanksgiving storms threaten 250m Americans | News Talk Florida (25 Nov) | — |
-| 34 | Kilmar Abrego Garcia leaves US voluntarily for Spain | AP News Summary (25 Nov) | — |
-| 35 | Gukesh faces Sindarov as World Chess Championship opens in Geneva | 26 Nov roundups (selfstudys) | — |
+| 1 | Macy's 100th Thanksgiving parade postponed to Sat 28 Nov; nor'easter, gusts to 60 mph | Reuters (25 Nov); WSJ; USA Today | CONFIRMED |
+| 2 | India marks 18 years since 26/11 Mumbai attacks (166 dead) + Constitution Day, 77 years on | IANS (26 Nov); PTI | CONFIRMED |
+| 3 | Gukesh meets Sindarov in Game 3, Geneva; level 1–1 after two draws; Sindarov has White, 14:00 UTC | Chess.com (25 Nov); ChessBase (26 Nov); FIDE | CONFIRMED |
+| 4 | US proposes tariffs on 14 economies; rates to 35% (Vietnam), China 20%, EU 15%, India 25%; hearings 25 Jan | USTR (25 Nov); Reuters | CONFIRMED |
+| 5 | Shenzhou-24 launches; first Pakistani astronaut (Muhammad Zeeshan Ali) reaches Tiangong | AP (Jiuquan, 25 Nov); Reuters | OFFICIAL |
+| 6 | Fuel tanker fire on Cairo ring road kills 31, injures 21; 27 vehicles burn | Reuters (25 Nov); CNN; The Times | CONFIRMED |
+| 7 | RSF drone strikes kill 19 civilians in Blue Nile (Damazin); 5 hurt at Roseires dam | Reuters (25 Nov) via Emergency Lawyers | REPORTED |
+| 8 | Leaked Rosstat records: at least 490,334 Russian soldiers dead since 2022 | BBC Russian (25 Nov) | REPORTED |
+| 9 | Israeli strike on Shati camp kills Hamas security chief Mohammad Majid Abu al-Ouf + wife + 2 daughters | AP Mideast roundup (25 Nov) | CONFIRMED |
+| 10 | Houthis claim strike on Ras Tanura refinery; Brent $91.46; Iran says tankers hit mines | AP roundup / News Talk Florida (25 Nov); Reuters | CLAIM |
+| 11 | AI rout: Nasdaq falls ~4%, S&P 500 −2.2%; global stocks mixed | AP (25 Nov) | CONFIRMED |
+| 12 | Bangladesh raises garment minimum wage 36% | Reuters-cited 26 Nov roundup (News word) | REPORTED |
+| 13 | North Korea expels Swiss envoy, orders office shut in 48 hours | AP (Seoul, 25 Nov); Reuters; BBC | CONFIRMED |
+| 14 | EU leaders meet in Brussels on budget (MFF 2028–2034) and Ukraine aid (€45bn loan for 2027) | European Council invitation (24 Nov); Reuters (26 Nov) | OFFICIAL |
+| 15 | Two Libyan naval officers die after Ukrainian drone hit on Russian warship in Benghazi | AP (Cairo, 25 Nov) | CONFIRMED |
+| 16 | Colombia marks 10 years since peace accord; UN warns commitments unfinished | UN News; Libre News 26 Nov edition | OFFICIAL |
+| 17 | Close-up images reveal stadium-sized crater on asteroid hit in planetary-defence test | BBC (26 Nov) | REPORTED |
+| 18 | Ukraine hits Savasleyka air base; five aircraft damaged | Reuters World News Summary (25 Nov) | — |
+| 19 | Russian strikes cut power in five Ukrainian regions | Reuters World News Summary (25 Nov) | — |
+| 20 | Ukraine drones hit Syzran plants; one killed in Samara | Reuters World News Summary (25 Nov) | — |
+| 21 | Poland proposes NATO weigh shooting down Russian missiles over Ukraine | Bloomberg (25 Nov) | — |
+| 22 | Zelenskyy to turn to US Congress if Trump peace bid fails by year-end | Bloomberg (25 Nov) | — |
+| 23 | Russian oil refining at 20-year low after hits on 18 refineries | Reuters via m.lamediterranee.eu (25 Nov) | — |
+| 24 | Melania Trump reunites nine more Ukrainian and Russian children with families | AP via m.lamediterranee.eu (25 Nov) | — |
+| 25 | Judges urge dropping Netanyahu bribery case | CNN; Globes (25 Nov) | — |
+| 26 | Ramaphosa wins court bid; impeachment report set aside | Reuters; Moneyweb (25 Nov) | — |
+| 27 | India gives Nepal ₹15,000 crore after Modi–Shah talks | 26 Nov India roundups (selfstudys) | — |
+| 28 | Sheikh Hasina seeks return to Bangladesh on 16 December | 26 Nov roundups (selfstudys) | — |
+| 29 | ECOWAS approves regional security force roadmap for end-2027 | Reuters via m.lamediterranee.eu (25 Nov) | — |
+| 30 | Malaysia sues Google for $146m over YouTube posts | 26 Nov roundup (News Talk) | — |
+| 31 | Indonesia gold mine flood kills nine | 26 Nov roundup (News Talk) | — |
+| 32 | Australia and Solomon Islands sign landmark security pact | Libre News 26 Nov edition | — |
+| 33 | US consumer confidence hits near two-year high | Libre News 26 Nov edition | — |
+| 34 | US economy grows 4.3% in third quarter | BEA second estimate (25 Nov); Reuters | — |
+| 35 | Kilmar Abrego Garcia leaves US voluntarily for Spain | AP News Summary (25 Nov) | — |
 
 Badge key: CONFIRMED = 2+ outlets · OFFICIAL = on the record · REPORTED =
 one outlet · CLAIM = one side's account.
@@ -106,8 +106,9 @@ one outlet · CLAIM = one side's account.
     Houthi Ras Tanura claim, Brent $91.46, Iran Hormuz, Libya officers,
     China AI standards, Q3 GDP 4.3%, Thanksgiving storms.
     https://www.newstalkflorida.com/featured/thanksgiving-news-headlines-including-usa-and-global-events/
-11. Daily News Brief — World News, 25 Nov 2026 (YouTube): tariffs 20–40% /
-    25 Jan hearing, Hormuz mines claim, Wall Street, Shenzhou-24, lead azide.
+11. Daily News Brief — World News, 25 Nov 2026 (YouTube): tariffs
+    (headline range; see #32 for the corrected capped rates) / 25 Jan
+    hearing, Hormuz mines claim, Wall Street, Shenzhou-24, lead azide.
     https://www.youtube.com/watch?v=EM7jB7unuR4
 12. 360LiveNews — 25 Nov 2026 roundup: Russian 490,334 deaths, North Korea
     expulsion, Savasleyka strike, Kim Jong-un nuclear status.
@@ -176,6 +177,49 @@ one outlet · CLAIM = one side's account.
     (25 Nov) — FOUR tankers caught fire between Mon and Tue 24 Nov.
     Basis for dropping the "four tankers" story 23.
 
+28. Reuters — "100th Macy's Thanksgiving Day Parade postponed to Saturday
+    due to storm", 25 Nov 2026 (via LA Post): 100th edition postponed two
+    days to Saturday 28 Nov, 8:30 a.m. EST; gusts 50–60 mph, sustained
+    30–38 mph; first weather reschedule. WSJ, 25 Nov 2026: parade
+    postponed to Saturday, nor'easter, gusts to 60–65 mph. USA Today,
+    25 Nov 2026: announced 25 Nov, 100th parade, rescheduled 28 Nov.
+    Story 1 (lead).
+    https://www.lapost.com/content/macy-s-thanksgiving-day-parade-in-new-york-city-postponed-due-to-storm-projections
+    https://www.wsj.com/us-news/macys-postpones-its-thanksgiving-day-parade-until-saturday-261dc15c
+    https://www.usatoday.com/story/news/nation/2026/11/25/macys-thanksgiving-day-parade-has-it-ever-been-canceled/92963528007/
+29. IANS — "'Terrorism is humanity's greatest enemy': CM Yogi pays tributes
+    to 26/11 victims", New Delhi, 26 Nov 2026: 18 years after the 26/11
+    Mumbai attacks, 10 terrorists, siege 26–29 Nov 2008, 166 lives.
+    Observer Voice, 26 Nov 2026: Constitution Day + 18th anniversary of
+    26/11, both 26 Nov; Constitution adopted 26 Nov 1949 (77 years).
+    Story 2 (lead).
+    https://thefreedompress.in/terrorism-is-humanitys-greatest-enemy-cm-yogi-pays-tributes-to-26-11-victims/
+    https://observervoice.com/todays-school-assembly-news-headlines-26-november-2026-255264/
+30. Chess.com — FIDE World Championship 2026 Game 2 report, 25 Nov 2026:
+    Game 2 drawn in 20 moves, scores level 1–1; Game 3 Thu 26 Nov,
+    9 a.m. ET / 15:00 CET (14:00 UTC), Sindarov has White. ChessBase,
+    published 26 Nov 2026: Game 3 live, schedule 26 Nov Game 3.
+    Story 3 (lead).
+    https://www.chess.com/news/view/2026-fide-world-chess-championship-game-2?page=2
+    https://en.chessbase.com/post/world-championship-2026-live
+31. European Council (Consilium) — invitation letter, 24 Nov 2026: special
+    European Council 26–27 Nov 2026, Brussels, focus on the next MFF and
+    Ukraine financing for 2027. Reuters (via KuCoin), published
+    2026-11-26T04:05Z: leaders meet Thu 26 Nov, €45bn Ukraine loan,
+    budget compromise ~€1.78tn. Story 14 (brief).
+    https://www.consilium.europa.eu/en/press/press-releases/?topic=122265
+    https://www.kucoin.com/news/flash/eu-leaders-clash-over-budget-and-ukraine-funding-at-brussels-summit
+32. USTR — Section 301 determinations, 25 Nov 2026 (via Flexport, 25 Nov):
+    proposed tariffs on 14 of the 16 economies investigated; China up to
+    20%, EU 15% cap, India up to 25% (17% with a deal), Vietnam up to 35%
+    (20% with a deal); hearings from 25 Jan 2027, nothing in effect
+    before then. The "20–40%" headline range in early Reuters copy is the
+    fallback range (China up to 40% if the truce lapses), not the proposed
+    capped rates — the v1 "16 economies / 20–40%" figures are corrected
+    here. Story 4 (mid).
+    https://www.flexport.com/blog/ustr-proposes-section-301-tariffs-on-14-economies/
+    https://www.kitco.com/news/off-the-wire/2026-11-25/trump-unveils-new-tariffs-fight-excess-factory-capacity-undeterred
+
 ## DATE CHECK — what was left out, and why
 
 - COP31 collapse in Antalya — 22 Nov 2026 (UN News). The summit ended
@@ -201,6 +245,10 @@ one outlet · CLAIM = one side's account.
   aggregates incidents from Mon–Tue 24 Nov (Tribunnews, 25 Nov); the
   new 25 Nov IRGC claim, reported by Reuters, was TWO tankers. Carried
   as story 23 in the first build; dropped in revision.
+- US tariff plan, Shenzhou-24 docking and Cairo tanker fire — all 25 Nov
+  2026 (USTR / AP / Reuters). Carried as mids 4–6, NOT leads: the leads
+  are 26-Nov-dated stories (see dating rule above). The v1 lead trio is
+  demoted for exactly this reason.
 - Not yet: OPEC+ meets Sunday 29 Nov 2026 on 2027 output (Reuters via
   FinanceFeeds, 25 Nov).
 

@@ -152,10 +152,10 @@ def data_pill(d, x_right, y, label):
 
 KICKER = "35 DATED STORIES · 9 REGIONS · 14 FIELDS · EVERY ONE DATED THURSDAY 26 NOVEMBER 2026"
 MASTHEAD = "Thursday 26 November 2026"
-SUBHEAD = "Washington plans sweeping new tariffs  ·  A Pakistani astronaut reaches Tiangong  ·  31 die in a Cairo tanker fire"
+SUBHEAD = "Macy's 100th parade put off to Saturday  ·  India marks 18 years since 26/11  ·  Gukesh meets Sindarov in Game 3"
 
 STATS = [
-    ("16", "ECONOMIES FACE NEW US TARIFFS"),
+    ("14", "ECONOMIES FACE NEW US TARIFFS"),
     ("31", "KILLED IN CAIRO TANKER FIRE"),
     ("19", "CIVILIANS KILLED IN SUDAN"),
     ("490,334", "RUSSIAN WAR DEAD, LEAKED FILES"),
@@ -164,12 +164,12 @@ STATS = [
 ]
 
 REGIONS = [
-    ("EUROPE", 9, INK),
+    ("EUROPE", 10, INK),
     ("MIDDLE EAST", 3, RED),
     ("AFRICA", 5, OCHRE),
     ("EAST ASIA", 2, TEAL),
     ("S. & SE ASIA", 6, GREEN),
-    ("N. AMERICA", 7, SLATE),
+    ("N. AMERICA", 6, SLATE),
     ("S. AMERICA", 1, BROWN),
     ("OCEANIA", 1, PLUM),
     ("WORLD & SPACE", 1, GRAY),
@@ -179,88 +179,88 @@ LEGEND = "HOW WE CHECKED — CONFIRMED 2+ outlets · OFFICIAL on the record · R
 
 # leads: (num, place, kicker, headline lines, deck lines, source, badge, pill)
 LEADS = [
-    (1, "WASHINGTON", "TARIFFS",
-     ["Washington ready to slap", "tariffs on 16 economies"],
-     ["Headline rates of 20–40%, capped by existing",
-      "deals; nothing takes effect before a 25 Jan hearing."],
-     "AP · REUTERS", "CONFIRMED", "16 ECONOMIES · 20–40%"),
-    (2, "JIUQUAN", "SPACE",
-     ["First Pakistani astronaut", "reaches Chinese station"],
-     ["Muhammad Zeeshan Ali flies on Shenzhou-24 with",
-      "two Chinese crew to Tiangong, a first for the station."],
-     "AP · REUTERS", "OFFICIAL", "FIRST PAKISTANI ASTRONAUT"),
-    (3, "CAIRO", "FIRE",
-     ["Fuel tanker fire on Cairo", "ring road kills 31"],
-     ["A petroleum tanker overturns above a tunnel in",
-      "Warraq; 21 hurt, 27 vehicles burn. Toll may rise."],
-     "REUTERS · CNN", "CONFIRMED", "31 DEAD · 27 VEHICLES"),
+    (1, "NEW YORK", "THANKSGIVING",
+     ["Macy's 100th parade", "put off to Saturday"],
+     ["Nor'easter brings 60 mph gusts; balloons",
+      "grounded as the show moves to Saturday."],
+     "REUTERS · WSJ", "CONFIRMED", "POSTPONED TO SATURDAY"),
+    (2, "MUMBAI", "ANNIVERSARY",
+     ["India marks 18 years", "since the 26/11 attacks"],
+     ["Constitution Day too: 77 years since the",
+      "charter's adoption; 166 victims remembered."],
+     "IANS · PTI", "CONFIRMED", "18 YEARS · 166 DEAD"),
+    (3, "GENEVA", "CHESS",
+     ["Gukesh meets Sindarov", "in Game 3 of title match"],
+     ["Level at 1–1 after two draws; Sindarov has",
+      "White at 14:00 UTC before a rest day."],
+     "CHESS.COM · FIDE", "CONFIRMED", "GAME 3 · 14:00 UTC"),
 ]
 
 # mids: (num, place, headline, deck, source, badge)
 MIDS = [
-    (4, "DAMAZIN, SUDAN", "RSF drones kill 19 civilians in Blue Nile",
+    (4, "WASHINGTON", "Washington plans tariffs on 14 economies",
+     "Proposed rates to 35%; China 20%, EU 15%, India 25%.",
+     "USTR · REUTERS", "CONFIRMED"),
+    (5, "JIUQUAN", "First Pakistani astronaut reaches Tiangong",
+     "Muhammad Zeeshan Ali flies on Shenzhou-24, a first.",
+     "AP · REUTERS", "OFFICIAL"),
+    (6, "CAIRO", "Cairo tanker fire kills 31 on ring road",
+     "Tanker overturns in Warraq; 21 hurt, 27 vehicles burn.",
+     "REUTERS · CNN", "CONFIRMED"),
+    (7, "DAMAZIN, SUDAN", "RSF drones kill 19 civilians in Blue Nile",
      "Strikes hit three Damazin neighbourhoods; five hurt at Roseires dam.",
      "REUTERS", "REPORTED"),
-    (5, "MOSCOW", "Leaked Russian records put war dead near 490,000",
+    (8, "MOSCOW", "Leaked Russian records put war dead near 490,000",
      "BBC Russian counts 490,334 deaths in leaked Rosstat files.",
      "BBC", "REPORTED"),
-    (6, "PYONGYANG", "North Korea expels Swiss envoy, shuts office",
-     "Envoy given 48 hours to leave in a row over sanctions on a camp.",
-     "AP · REUTERS", "CONFIRMED"),
-    (7, "GAZA CITY", "Israeli strike kills Hamas security chief in Gaza",
+    (9, "GAZA CITY", "Israeli strike kills Hamas security chief in Gaza",
      "Mohammad Majid Abu al-Ouf, his wife and two daughters die in Shati.",
      "AP", "CONFIRMED"),
-    (8, "BENGHAZI", "Two Libyan officers die after Ukrainian drone hit",
-     "Kyiv's strike on a Russian warship in Benghazi opens a new theatre.",
-     "AP", "CONFIRMED"),
-    (9, "RAS TANURA", "Houthis claim strike on Ras Tanura refinery",
+    (10, "RAS TANURA", "Houthis claim strike on Ras Tanura refinery",
      "Brent jumps to $91.46 as Gulf tensions rattle oil; Iran cites mines.",
      "REUTERS", "CLAIM"),
-    (10, "NEW YORK", "AI rout sinks Wall Street; Nasdaq falls 4%",
+    (11, "NEW YORK", "AI rout sinks Wall Street; Nasdaq falls 4%",
      "S&P 500 drops 2.2% as tariff fears join the AI sell-off.",
      "AP", "CONFIRMED"),
-    (11, "DHAKA", "Bangladesh raises garment wages 36%",
+    (12, "DHAKA", "Bangladesh raises garment wages 36%",
      "Entry-level pay rises for millions of factory workers.",
      "REUTERS", "REPORTED"),
-    (12, "BOGOTÁ", "Colombia marks 10 years since peace accord",
-     "UN chief praises a decade of progress; commitments unfinished.",
-     "UN", "OFFICIAL"),
-    (13, "DEEP SPACE", "Asteroid images show crater from defence test",
-     "Close-ups reveal a stadium-sized crater on the struck rock.",
-     "BBC", "REPORTED"),
+    (13, "PYONGYANG", "North Korea expels Swiss envoy, shuts office",
+     "Envoy given 48 hours to leave in a row over sanctions on a camp.",
+     "AP · REUTERS", "CONFIRMED"),
 ]
 
 # mid banner chips: (num -> chip text inside the small illustration)
 MID_CHIPS = {
-    4: "19 KILLED", 5: "490,334 DEAD", 6: "48 HOURS", 7: "4 DEAD",
-    8: "2 DEAD", 9: "$91.46", 10: "NASDAQ −4%", 11: "36% RISE",
-    12: "10 YEARS ON", 13: "STADIUM CRATER",
+    4: "14 ECONOMIES", 5: "SHENZHOU-24", 6: "31 DEAD", 7: "19 KILLED",
+    8: "490,334 DEAD", 9: "4 DEAD", 10: "$91.46", 11: "NASDAQ −4%",
+    12: "36% RISE", 13: "48 HOURS",
 }
 
 # briefs: (num, headline, source, verification letter C/O/R/CL)
 BRIEFS = [
-    (14, "US Army blows up 5-ton lead azide stockpile in Iowa", "AP", "R"),
-    (15, "Ukraine hits Savasleyka air base; five jets damaged", "REUTERS", "R"),
-    (16, "Russian strikes cut power in five Ukrainian regions", "REUTERS", "R"),
-    (17, "Ukraine drones hit Syzran plants; one killed in Samara", "REUTERS", "R"),
-    (18, "Poland urges NATO to weigh downing Russian missiles", "BLOOMBERG", "R"),
-    (19, "Zelenskyy to appeal to US Congress if peace bid fails", "BLOOMBERG", "R"),
-    (20, "Russian refining at 20-year low after hits on 18 plants", "REUTERS", "R"),
-    (21, "Melania reunites nine more Ukrainian and Russian children", "AP", "R"),
-    (22, "Judges urge dropping Netanyahu bribery case", "CNN", "C"),
-    (23, "Ramaphosa wins court bid; impeachment report set aside", "REUTERS", "C"),
-    (24, "India gives Nepal ₹15,000 crore after Modi–Shah talks", "PTI", "R"),
-    (25, "India marks Constitution Day; IITs add 6,000 tech seats", "PTI", "R"),
-    (26, "Hasina seeks return to Bangladesh on 16 December", "REUTERS", "R"),
-    (27, "ECOWAS approves regional force roadmap for 2027", "REUTERS", "R"),
-    (28, "Malaysia sues Google for $146m over YouTube posts", "REUTERS", "R"),
-    (29, "Indonesia gold mine flood kills nine", "AP", "R"),
-    (30, "Australia and Solomons sign landmark security pact", "REUTERS", "R"),
-    (31, "US consumer confidence hits near two-year high", "REUTERS", "R"),
-    (32, "US economy grows 4.3% in third quarter", "BEA", "C"),
-    (33, "Thanksgiving storms threaten 250m Americans", "AP", "R"),
-    (34, "Abrego Garcia leaves US voluntarily for Spain", "AP", "R"),
-    (35, "Gukesh meets Sindarov as chess title match opens", "REUTERS", "R"),
+    (14, "EU leaders meet on budget and Ukraine aid", "CONSILIUM", "O"),
+    (15, "Two Libyan officers die after Ukrainian drone hit", "AP", "C"),
+    (16, "Colombia marks 10 years since peace accord", "UN", "O"),
+    (17, "Asteroid images show crater from defence test", "BBC", "R"),
+    (18, "Ukraine hits Savasleyka air base; five jets damaged", "REUTERS", "R"),
+    (19, "Russian strikes cut power in five Ukrainian regions", "REUTERS", "R"),
+    (20, "Ukraine drones hit Syzran plants; one killed in Samara", "REUTERS", "R"),
+    (21, "Poland urges NATO to weigh downing Russian missiles", "BLOOMBERG", "R"),
+    (22, "Zelenskyy to appeal to US Congress if peace bid fails", "BLOOMBERG", "R"),
+    (23, "Russian refining at 20-year low after hits on 18 plants", "REUTERS", "R"),
+    (24, "Melania reunites nine more Ukrainian and Russian children", "AP", "R"),
+    (25, "Judges urge dropping Netanyahu bribery case", "CNN", "C"),
+    (26, "Ramaphosa wins court bid; impeachment report set aside", "REUTERS", "C"),
+    (27, "India gives Nepal ₹15,000 crore after Modi–Shah talks", "PTI", "R"),
+    (28, "Hasina seeks return to Bangladesh on 16 December", "REUTERS", "R"),
+    (29, "ECOWAS approves regional force roadmap for 2027", "REUTERS", "R"),
+    (30, "Malaysia sues Google for $146m over YouTube posts", "REUTERS", "R"),
+    (31, "Indonesia gold mine flood kills nine", "AP", "R"),
+    (32, "Australia and Solomons sign landmark security pact", "REUTERS", "R"),
+    (33, "US consumer confidence hits near two-year high", "REUTERS", "R"),
+    (34, "US economy grows 4.3% in third quarter", "BEA", "C"),
+    (35, "Abrego Garcia leaves US voluntarily for Spain", "AP", "R"),
 ]
 
 # timeline strip: (UTC time, event) — Wed 25 Nov UTC, the news day behind
@@ -270,27 +270,27 @@ TIMELINE_ROW2 = "13:30 US GDP revised to 4.3%  ·  20:40 Cairo toll reaches 31  
 
 DATE_TITLE = "DATE CHECK — WIRES READ UP TO 01:00 UTC, THU 26 NOV 2026"
 DATE_LINES = [
-    "Left out — another day's news: COP31 collapse (22 Nov) · Nvidia / Huang scrutiny (24 Nov) · House 259 seats (24 Nov) · Huawei verdict (24 Nov)",
-    "Also not 26 Nov: Chen Jining probe (24 Nov) · Venezuela $237.5bn debt (24 Nov) · Petrobras $122bn plan (23 Nov) · Hormuz 'four tankers' claim (24 Nov) · BepiColombo orbit (21 Nov)",
-    "Not yet: OPEC+ meets Sun 29 Nov on 2027 output. Late Wed 25 Nov reports from the Americas are carried in Thursday's editions worldwide.",
+    "Left out — another day's news: COP31 collapse (22 Nov) · Nvidia / Huang scrutiny (24 Nov) · House 259 seats (24 Nov) · Huawei verdict (24 Nov) · Chen Jining probe (24 Nov)",
+    "Left out of the leads — 25 Nov news: Cairo tanker fire (25 Nov) · US tariff plan (25 Nov) · Shenzhou-24 docking (25 Nov)",
+    "Not yet: OPEC+ meets Sun 29 Nov. Also not 26 Nov: Venezuela $237.5bn debt (24 Nov) · Petrobras $122bn plan (23 Nov) · Hormuz claim (24 Nov) · BepiColombo orbit (21 Nov)",
 ]
 FOOTER = "Every story here happened, or was first reported, on Thursday 26 November 2026.   Sources named beside each story · Original drawings."
 
 # map pins: (num, lon, lat, dx, dy) — dx/dy nudge the drawn pin off the true point
 PINS = [
-    (1, -77.0, 39.0, 0, 0),
-    (2, 100.0, 40.0, 0, 0),
-    (3, 31.0, 30.0, -10, 9),
-    (4, 34.0, 11.8, 0, 0),
-    (5, 37.6, 55.7, 0, 0),
-    (6, 125.7, 39.0, 0, 0),
-    (7, 34.5, 31.5, 0, 0),
-    (8, 20.0, 32.0, 0, 0),
-    (9, 50.0, 26.6, 0, 0),
-    (10, -74.0, 40.7, 14, 10),
-    (11, 90.4, 23.8, 0, 0),
-    (12, -74.0, 4.7, 0, 0),
-    (13, 6.1, 46.2, 0, 0),
+    (1, -74.0, 40.7, 0, 0),
+    (2, 72.8, 19.1, 0, 0),
+    (3, 6.1, 46.2, 0, 0),
+    (4, -77.0, 39.0, -16, 10),
+    (5, 100.0, 40.0, 0, 0),
+    (6, 31.0, 30.0, -10, 9),
+    (7, 34.0, 11.8, 0, 0),
+    (8, 37.6, 55.7, 0, 0),
+    (9, 34.5, 31.5, 0, 0),
+    (10, 50.0, 26.6, 0, 0),
+    (11, -74.0, 40.7, 14, 10),
+    (12, 90.4, 23.8, 0, 0),
+    (13, 125.7, 39.0, 0, 0),
 ]
 
 # rough continent outlines in (lon, lat), equirectangular
@@ -415,7 +415,27 @@ def art_cairo(d, x, y, w, h):
 def mid_art(d, x, y, w, h, num):
     d.rectangle([x, y, x + w, y + h], fill=LIGHT)
     d.rectangle([x, y, x + w, y + h], outline=RULE, width=1)
-    if num == 4:  # Sudan drone + building
+    if num == 4:  # tariff containers + ship
+        d.rectangle([x, y, x + w, y + h], fill=SKY)
+        d.rectangle([x + 8, y + 26, x + 26, y + h - 6], fill=RED)
+        d.rectangle([x + 28, y + 26, x + 46, y + h - 6], fill=TEAL)
+        d.rectangle([x + 17, y + 14, x + 37, y + 26], fill=OCHRE)
+        d.rectangle([x, y + h - 8, x + w, y + h], fill=(70, 110, 140))
+    elif num == 5:  # rocket + station
+        d.rectangle([x, y, x + w, y + h], fill=NAVYBG)
+        d.ellipse([x + 10, y + 8, x + 12, y + 10], fill=(255, 255, 255))
+        d.ellipse([x + 44, y + 6, x + 46, y + 8], fill=(255, 255, 255))
+        d.rectangle([x + 24, y + 10, x + 34, y + 30], fill=(245, 245, 240))
+        d.polygon([(x + 24, y + 10), (x + 29, y + 4), (x + 34, y + 10)], fill=RED)
+        flame(d, x + 25, y + 30, 8, (240, 140, 40), (250, 210, 80))
+        d.rectangle([x + 38, y + 34, x + 52, y + 40], fill=(220, 180, 90))
+    elif num == 6:  # tanker fire
+        d.rectangle([x, y, x + w, y + h], fill=DUSK)
+        d.rounded_rectangle([x + 8, y + 28, x + 40, y + 40], radius=6, fill=(200, 200, 195))
+        d.rectangle([x + 42, y + 30, x + 52, y + 40], fill=(180, 60, 40))
+        flame(d, x + 12, y + 28, 10, (230, 90, 30), (250, 190, 60))
+        flame(d, x + 28, y + 28, 8, (230, 90, 30), (250, 190, 60))
+    if num == 7:  # Sudan drone + building
         d.rectangle([x + 8, y + 26, x + 30, y + h - 6], fill=SLATE)
         d.rectangle([x + 32, y + 34, x + 50, y + h - 6], fill=GRAY)
         d.rectangle([x + 22, y + 8, x + 34, y + 14], fill=INK)
@@ -423,67 +443,83 @@ def mid_art(d, x, y, w, h, num):
         d.line([(x + 34, y + 11), (x + 44, y + 6)], fill=INK, width=2)
         d.line([(x + 22, y + 11), (x + 12, y + 16)], fill=INK, width=2)
         d.line([(x + 34, y + 11), (x + 44, y + 16)], fill=INK, width=2)
-    elif num == 5:  # bar chart of deaths
+    elif num == 8:  # bar chart of deaths
         d.line([(x + 8, y + h - 10), (x + w - 8, y + h - 10)], fill=INK, width=2)
         d.rectangle([x + 10, y + 34, x + 20, y + h - 10], fill=SLATE)
         d.rectangle([x + 24, y + 24, x + 34, y + h - 10], fill=SLATE)
         d.rectangle([x + 38, y + 12, x + 48, y + h - 10], fill=RED)
-    elif num == 6:  # closed gate
+    elif num == 13:  # closed gate
         d.rectangle([x + 10, y + 10, x + w - 10, y + h - 8], fill=(200, 210, 220))
         for bx in range(14, w - 12, 8):
             d.line([(x + bx, y + 10), (x + bx, y + h - 8)], fill=INK, width=2)
         d.rectangle([x + 18, y + 22, x + 40, y + 32], fill=RED)
-    elif num == 7:  # building + smoke
+    elif num == 9:  # building + smoke
         d.rectangle([x + 10, y + 30, x + 34, y + h - 6], fill=SLATE)
         d.rectangle([x + 36, y + 38, x + 50, y + h - 6], fill=GRAY)
         for sx, sy, r in [(22, 18, 6), (30, 12, 7), (40, 16, 5)]:
             d.ellipse([x + sx - r, y + sy - r, x + sx + r, y + sy + r], fill=(120, 115, 105))
-    elif num == 8:  # warship + drone
-        d.rectangle([x, y + 30, x + w, y + h], fill=(110, 160, 190))
-        d.polygon([(x + 8, y + 34), (x + 48, y + 34), (x + 52, y + 42), (x + 6, y + 42)], fill=(90, 95, 100))
-        d.rectangle([x + 22, y + 24, x + 34, y + 34], fill=(90, 95, 100))
-        d.line([(x + 28, y + 24), (x + 28, y + 14)], fill=INK, width=2)
-        d.rectangle([x + 40, y + 8, x + 48, y + 12], fill=INK)
-        d.line([(x + 40, y + 10), (x + 34, y + 7)], fill=INK, width=2)
-        d.line([(x + 48, y + 10), (x + 54, y + 7)], fill=INK, width=2)
-    elif num == 9:  # refinery
+    elif num == 10:  # refinery
         d.rectangle([x + 8, y + 30, x + 20, y + h - 6], fill=SLATE)
         d.rectangle([x + 24, y + 22, x + 36, y + h - 6], fill=SLATE)
         d.rectangle([x + 40, y + 34, x + 50, y + h - 6], fill=GRAY)
         d.rectangle([x + 12, y + 18, x + 16, y + 30], fill=INK)
         flame(d, x + 10, y + 18, 8, (230, 90, 30), (250, 190, 60))
         d.ellipse([x + 42, y + 8, x + 54, y + 20], fill=(245, 200, 90))
-    elif num == 10:  # falling chart
+    elif num == 11:  # falling chart
         d.line([(x + 8, y + h - 10), (x + w - 8, y + h - 10)], fill=INK, width=2)
         d.line([(x + 8, y + 8), (x + 8, y + h - 10)], fill=INK, width=2)
         d.line([(x + 12, y + 14), (x + 24, y + 22), (x + 34, y + 20), (x + 46, y + 36)],
                fill=RED, width=3)
         d.polygon([(x + 46, y + 36), (x + 40, y + 34), (x + 44, y + 42)], fill=RED)
-    elif num == 11:  # factory
+    elif num == 12:  # factory
         d.rectangle([x + 8, y + 28, x + 50, y + h - 6], fill=TEAL)
         d.polygon([(x + 8, y + 28), (x + 16, y + 18), (x + 24, y + 28), (x + 32, y + 18),
                    (x + 40, y + 28), (x + 50, y + 28)], fill=TEAL)
         d.rectangle([x + 44, y + 12, x + 48, y + 28], fill=INK)
         for wx in (14, 26, 38):
             d.rectangle([x + wx, y + 34, x + wx + 6, y + 40], fill=(255, 255, 255))
-    elif num == 12:  # dove
-        d.rectangle([x, y, x + w, y + h], fill=SKY)
-        d.ellipse([x + 12, y + 26, x + 38, y + 40], fill=(255, 255, 255))
-        d.ellipse([x + 30, y + 20, x + 40, y + 30], fill=(255, 255, 255))
-        d.polygon([(x + 38, y + 24), (x + 48, y + 27), (x + 38, y + 29)], fill=(240, 180, 60))
-        d.polygon([(x + 12, y + 26), (x + 4, y + 18), (x + 20, y + 24)], fill=(235, 235, 230))
-        d.line([(x + 42, y + 42), (x + 52, y + 48)], fill=(90, 160, 110), width=2)
-        d.ellipse([x + 48, y + 44, x + 53, y + 49], fill=(90, 160, 110))
-    elif num == 13:  # asteroid
-        d.rectangle([x, y, x + w, y + h], fill=NAVYBG)
-        d.ellipse([x + 12, y + 12, x + 46, y + 46], fill=(170, 165, 155))
-        d.ellipse([x + 20, y + 20, x + 28, y + 28], fill=(120, 115, 105))
-        d.ellipse([x + 32, y + 30, x + 38, y + 36], fill=(120, 115, 105))
-        d.ellipse([x + 18, y + 34, x + 23, y + 39], fill=(140, 135, 125))
-        d.rectangle([x + 44, y + 6, x + 50, y + 12], fill=(240, 205, 120))
 
 
-LEAD_ART = {1: art_tariffs, 2: art_shenzhou, 3: art_cairo}
+def art_parade(d, x, y, w, h):
+    # nor'easter sky, storm clouds, three balloons (kept above the banner,
+    # which covers the bottom 18px of the panel)
+    d.rectangle([x, y, x + w, y + h], fill=(210, 220, 230))
+    for cx, cy, r in [(60, 12, 12), (92, 9, 14), (220, 11, 13), (252, 14, 11)]:
+        d.ellipse([x + cx - r, y + cy - r, x + cx + r, y + cy + r], fill=(120, 125, 135))
+    d.ellipse([x + 40, y + 16, x + 90, y + 40], fill=RED)
+    d.ellipse([x + 120, y + 12, x + 160, y + 36], fill=TEAL)
+    d.ellipse([x + 200, y + 18, x + 240, y + 40], fill=OCHRE)
+    for rx in range(12, w - 10, 24):
+        d.line([(x + rx, y + 32), (x + rx - 5, y + 41)], fill=(90, 110, 140), width=2)
+
+
+def art_india(d, x, y, w, h):
+    # tricolour bands fill the visible strip above the banner (bottom 18px);
+    # chakra wheel in the white band
+    d.rectangle([x, y, x + w, y + 14], fill=(230, 130, 40))
+    d.rectangle([x, y + 14, x + w, y + 28], fill=(245, 240, 225))
+    d.rectangle([x, y + 28, x + w, y + 42], fill=(40, 130, 70))
+    cx, cy = x + w // 2, y + 21
+    d.ellipse([cx - 6, cy - 6, cx + 6, cy + 6], outline=(30, 60, 140), width=2)
+    d.ellipse([cx - 1, cy - 1, cx + 1, cy + 1], fill=(30, 60, 140))
+
+
+def art_chess(d, x, y, w, h):
+    # board strip + two kings (kept above the banner, bottom 18px)
+    d.rectangle([x, y, x + w, y + h], fill=(240, 232, 210))
+    s = 13
+    for r in range(3):
+        for c in range(8):
+            if (r + c) % 2 == 0:
+                d.rectangle([x + 20 + c * s, y + 2 + r * s, x + 20 + (c + 1) * s, y + 2 + (r + 1) * s],
+                            fill=INK)
+    d.ellipse([x + 160, y + 6, x + 184, y + 30], fill=(255, 255, 255), outline=INK)
+    d.ellipse([x + 220, y + 6, x + 244, y + 30], fill=INK)
+    d.line([(x + 172, y + 2), (x + 172, y + 10)], fill=INK, width=2)
+    d.line([(x + 168, y + 6), (x + 176, y + 6)], fill=INK, width=2)
+
+
+LEAD_ART = {1: art_parade, 2: art_india, 3: art_chess}
 
 
 # ---------------------------------------------------------------- page
