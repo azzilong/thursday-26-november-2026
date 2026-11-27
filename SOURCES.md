@@ -1,28 +1,39 @@
 # Sources — Thursday 26 November 2026
 
-Wires read up to **05:00 UTC, Thursday 26 November 2026**. The competition
-leaderboard was empty at build time (0 rows), so the story set was built from
-independent multi-source wire research instead of a leaderboard consensus.
+Wires read up to **12:00 UTC, Friday 27 November 2026** (v3 revision;
+v2 wires were read up to 05:00 UTC, Thursday 26 November 2026). The
+competition leaderboard was empty at build time (0 rows), so the story set
+was built from independent multi-source wire research instead of a
+leaderboard consensus.
 
-Dating rule used (revised): the three leads are pegged to 26 November 2026
-itself — the Macy's parade postponement (Thanksgiving Day), the 26/11
-anniversary + Constitution Day, and Gukesh–Sindarov Game 3. Stories first
-reported on 25 November (the tariff plan, the Shenzhou-24 docking, the Cairo
-tanker fire) are carried as mids, not leads. Stories first reported on
-24 November or earlier are listed under DATE CHECK below and were left out.
+Dating rule used (revised v3): the three leads are pegged to 26 November
+2026 itself — the Macy's parade postponement (Thanksgiving Day), the 26/11
+anniversary + Constitution Day, and Gukesh–Sindarov Game 3. The pictured
+mids #4–6 are likewise 26-November stories (Kyiv drones, Bank of Korea
+hike, DR Congo Ebola tally — all first reported 26 Nov). Stories first
+reported on 25 November (the tariff plan, the Shenzhou-24 docking, the
+Cairo tanker fire) are EXCLUDED from the page entirely in v3 (they were
+mids #4–6 in v2) and are listed under DATE CHECK below. Stories first
+reported on 24 November or earlier are listed under DATE CHECK below and
+were left out.
 
 Fields counted for the kicker (14): Politics, War, Diplomacy, Markets,
-Energy, Space & Science, Law, Disaster, Sport, Education, Labour, Trade,
-Weather, Security. Regions (9): Europe 10 · Middle East 3 · Africa 5 ·
-East Asia 2 · South & SE Asia 6 · N. America 6 · S. America 1 · Oceania 1 ·
-World & Space 1 (= 35).
+Energy, Space & Science, Law, Disaster, Sport, Health, Labour, Weather,
+Security, Education. Regions (9): Europe 11 · Middle East 3 · Africa 5 ·
+East Asia 2 · South & SE Asia 6 · N. America 5 · Latin America 1 ·
+Oceania 1 · World & Space 1 (= 35).
 
-Timeline strip ("THURSDAY IN UTC"): the times are Wed 25 Nov UTC, the
-news day behind Thursday's editions — 00:18 Shenzhou-24 liftoff and 03:56
-docking (Spacefacts / Wikipedia); 10:03 AP News Summary 5:03 a.m. EST
-(tariffs plan); 13:05 Brent $92.41 print (FinanceFeeds, 25 Nov 13:10 GMT);
-13:30 BEA Q3 GDP release 8:30 a.m. EST (4.3%); 20:40 AP Mideast roundup
-3:40 p.m. EST (Cairo toll 31); 21:00 NYSE close 4:00 p.m. EST (Nasdaq −4%).
+Timeline strip ("THE NEWS DAY IN UTC"): the news day behind Thursday's
+editions, with the three stale 25 Nov pegs re-pegged to 26 Nov times in v3
+— 01:17 Bank of Korea decision (WSJ piece timestamp 01:17 GMT, 26 Nov);
+08:26 Ukrainian Air Force drone count (26 Nov, 08:26 UTC); 11:00 EU
+summit opens in Brussels (negotiations "around midday" CET, euronews);
+13:05 Brent $92.41 print (FinanceFeeds, 25 Nov 13:10 GMT); 13:30 BEA Q3
+GDP release 8:30 a.m. EST (4.3%, second estimate, revised up from 3.4%);
+14:00 Gukesh–Sindarov Game 3 begins in Geneva (Chess.com Game 2 report,
+25 Nov: Game 3 Thu 26 Nov, 9 a.m. ET / 15:00 CET / 14:00 UTC; ChessBase
+26 Nov: Game 3 drawn in 60 moves, 1.5–1.5); 21:00 NYSE close
+4:00 p.m. EST (Nasdaq −4%).
 
 ## The 35 stories
 
@@ -31,9 +42,9 @@ docking (Spacefacts / Wikipedia); 10:03 AP News Summary 5:03 a.m. EST
 | 1 | Macy's 100th Thanksgiving parade postponed to Sat 28 Nov; nor'easter, gusts to 60 mph | Reuters (25 Nov); WSJ; USA Today | CONFIRMED |
 | 2 | India marks 18 years since 26/11 Mumbai attacks (166 dead) + Constitution Day, 77 years on | IANS (26 Nov); PTI | CONFIRMED |
 | 3 | Gukesh meets Sindarov in Game 3, Geneva; level 1–1 after two draws; Sindarov has White, 14:00 UTC | Chess.com (25 Nov); ChessBase (26 Nov); FIDE | CONFIRMED |
-| 4 | US proposes tariffs on 14 economies; rates to 35% (Vietnam), China 20%, EU 15%, India 25%; hearings 25 Jan | USTR (25 Nov); Reuters | CONFIRMED |
-| 5 | Shenzhou-24 launches; first Pakistani astronaut (Muhammad Zeeshan Ali) reaches Tiangong | AP (Jiuquan, 25 Nov); Reuters | OFFICIAL |
-| 6 | Fuel tanker fire on Cairo ring road kills 31, injures 21; 27 vehicles burn | Reuters (25 Nov); CNN; The Times | CONFIRMED |
+| 4 | Russia fires 113 drones at Kyiv overnight; ballistic missiles wound 7, hit shopping centre + 2 buildings; air defences down 87 of 113 (76 jet-powered) | Reuters (26 Nov); AP; NY Post | CONFIRMED |
+| 5 | Bank of Korea lifts base rate to 3.25% (+0.25pp, 5–2 vote); third hike since July; 2027 growth outlook raised to 4.1% | Reuters (26 Nov); WSJ; Korea JoongAng Daily (26 Nov) | CONFIRMED |
+| 6 | Ebola cases pass 12,000 in DR Congo (12,021 confirmed, 5,904 dead); Ituri worst-hit; second-largest outbreak ever | Reuters (26 Nov); AP (26 Nov) | CONFIRMED |
 | 7 | RSF drone strikes kill 19 civilians in Blue Nile (Damazin); 5 hurt at Roseires dam | Reuters (25 Nov) via Emergency Lawyers | REPORTED |
 | 8 | Leaked Rosstat records: at least 490,334 Russian soldiers dead since 2022 | BBC Russian (25 Nov) | REPORTED |
 | 9 | Israeli strike on Shati camp kills Hamas security chief Mohammad Majid Abu al-Ouf + wife + 2 daughters | AP Mideast roundup (25 Nov) | CONFIRMED |
@@ -41,7 +52,7 @@ docking (Spacefacts / Wikipedia); 10:03 AP News Summary 5:03 a.m. EST
 | 11 | AI rout: Nasdaq falls ~4%, S&P 500 −2.2%; global stocks mixed | AP (25 Nov) | CONFIRMED |
 | 12 | Bangladesh raises garment minimum wage 36% | Reuters-cited 26 Nov roundup (News word) | REPORTED |
 | 13 | North Korea expels Swiss envoy, orders office shut in 48 hours | AP (Seoul, 25 Nov); Reuters; BBC | CONFIRMED |
-| 14 | EU leaders meet in Brussels on budget (MFF 2028–2034) and Ukraine aid (€45bn loan for 2027) | European Council invitation (24 Nov); Reuters (26 Nov) | OFFICIAL |
+| 14 | EU summit ends early with no budget deal; no agreement on 2028–2034 budget or €45bn Ukraine loan; second day cancelled | AP (26 Nov) | CONFIRMED |
 | 15 | Two Libyan naval officers die after Ukrainian drone hit on Russian warship in Benghazi | AP (Cairo, 25 Nov) | CONFIRMED |
 | 16 | Colombia marks 10 years since peace accord; UN warns commitments unfinished | UN News; Libre News 26 Nov edition | OFFICIAL |
 | 17 | Close-up images reveal stadium-sized crater on asteroid hit in planetary-defence test | BBC (26 Nov) | REPORTED |
@@ -61,7 +72,7 @@ docking (Spacefacts / Wikipedia); 10:03 AP News Summary 5:03 a.m. EST
 | 31 | Indonesia gold mine flood kills nine | 26 Nov roundup (News Talk) | — |
 | 32 | Australia and Solomon Islands sign landmark security pact | Libre News 26 Nov edition | — |
 | 33 | US consumer confidence hits near two-year high | Libre News 26 Nov edition | — |
-| 34 | US economy grows 4.3% in third quarter | BEA second estimate (25 Nov); Reuters | — |
+| 34 | US economy grew 4.3% in third quarter (second estimate, revised up from 3.4%) | BEA second estimate (25 Nov); Reuters | — |
 | 35 | Kilmar Abrego Garcia leaves US voluntarily for Spain | AP News Summary (25 Nov) | — |
 
 Badge key: CONFIRMED = 2+ outlets · OFFICIAL = on the record · REPORTED =
@@ -216,9 +227,50 @@ one outlet · CLAIM = one side's account.
     before then. The "20–40%" headline range in early Reuters copy is the
     fallback range (China up to 40% if the truce lapses), not the proposed
     capped rates — the v1 "16 economies / 20–40%" figures are corrected
-    here. Story 4 (mid).
+    here. Story 4 in v1/v2 (mid); EXCLUDED in v3.
     https://www.flexport.com/blog/ustr-proposes-section-301-tariffs-on-14-economies/
     https://www.kitco.com/news/off-the-wire/2026-11-25/trump-unveils-new-tariffs-fight-excess-factory-capacity-undeterred
+
+## v3 revision sources (wires read 27 Nov 2026, up to 12:00 UTC)
+
+33. Reuters — "Russian forces hit Kyiv with ballistic missiles, seven
+    wounded, mayor says", 26 Nov 2026 (via TBS News / Devdiscourse /
+    EuropeSays): overnight 25–26 Nov, 113 Shahed-type attack drones
+    (76 jet-powered) plus ballistic missiles; air defences down or
+    neutralise 87 drones; missiles hit a shopping centre and two other
+    buildings in Kyiv, 7 wounded (2 seriously); 2 killed in Kharkiv;
+    power cut in seven regions. Air Force report 26 Nov, 08:26 UTC.
+    Story 4 (mid, v3). Timeline peg 08:26.
+    https://www.tbsnews.net/world/russian-forces-hit-kyiv-ballistic-missiles-seven-wounded-mayor-says-1615166
+    https://www.devdiscourse.com/article/international/4012543-russian-forces-hit-kyiv-with-ballistic-missiles-seven-wounded-mayor-says?amp
+34. Reuters — "South Korea's central bank raises rates, upgrades 2027
+    growth outlook", Seoul, 26 Nov 2026 (via WTBoxes); WSJ — "Bank of
+    Korea Resumes Rate Hikes as AI Boom Fuels Growth", 25 Nov 20:17 ET
+    (01:17 GMT 26 Nov); Korea JoongAng Daily, published
+    2026-11-26T01:43:42Z: Bank of Korea raises benchmark rate 0.25pp to
+    3.25% (5–2 vote), third hike since July (2.75% Jul, 3.00% Aug),
+    highest since Nov 2024; 2026 growth forecast raised to 3.9%,
+    2027 to 4.1%. Story 5 (mid, v3). Timeline peg 01:17.
+    https://www.wsj.com/economy/central-banking/bank-of-korea-resumes-rate-hikes-as-ai-boom-fuels-growth-f28c5cdb
+    https://www.koreajoongangdaily.com/business/bok-resumes-rate-hikes-as-inflation-persists/12992056
+35. Reuters / AP — DR Congo Ebola outbreak tops 12,000 cases, 26 Nov
+    2026 (Reuters Threads post 26 Nov; AP Threads post 26 Nov; SANA,
+    Sahara Reporters, CGTN Europe same day): 12,021 confirmed cases,
+    5,904 deaths, ~49% case fatality, Ituri province worst-hit,
+    second-largest outbreak ever; fighting hampering containment.
+    Story 6 (mid, v3).
+    https://www.threads.com/@reuters/post/DgM87AEkVDE
+    https://www.threads.com/@apnews/post/DgMuH0WkYDs
+36. AP — "EU leaders split over budget spending and a $49 billion loan to
+    Ukraine", Brussels, 26 Nov 2026 (via reflector.com); euronews via
+    Stockbiz: leaders failed to agree the 2028–2034 long-term budget or
+    the €45bn Ukraine loan at the extraordinary Brussels summit on
+    Thursday 26 Nov; negotiations began around midday; the summit was
+    cut short and the second day cancelled; Costa seeks a compromise
+    before year-end, talks resume in December (Dec 17 / Dec 18–19).
+    Story 14 (brief, v3). Timeline peg 11:00 ("around midday" CET).
+    https://www.reflector.com/news/national/eu-leaders-split-over-budget-spending-and-a-49-billion-loan-to-ukraine/article_2de4548f-1652-54af-b5ba-b83952609434.html
+    https://stockbiz.vn/en/news/europe-is-eager-to-help-ukraine-but-doesnt-know-what-to-do/42951459
 
 ## DATE CHECK — what was left out, and why
 
@@ -246,9 +298,13 @@ one outlet · CLAIM = one side's account.
   new 25 Nov IRGC claim, reported by Reuters, was TWO tankers. Carried
   as story 23 in the first build; dropped in revision.
 - US tariff plan, Shenzhou-24 docking and Cairo tanker fire — all 25 Nov
-  2026 (USTR / AP / Reuters). Carried as mids 4–6, NOT leads: the leads
-  are 26-Nov-dated stories (see dating rule above). The v1 lead trio is
-  demoted for exactly this reason.
+  2026 (USTR / AP / Reuters). Carried as mids 4–6 in v2; EXCLUDED from
+  the page entirely in v3 and replaced by 26-November stories (Kyiv 113
+  drones, Bank of Korea 3.25%, DR Congo Ebola 12,021). The v2 page
+  pictured them while its own DATE CHECK called them 25 Nov news — the
+  self-contradiction the v3 revision fixes. The stat strip's old "14
+  economies" and "31 killed in Cairo" cells are likewise replaced
+  (12,021 Ebola cases; 113 drones at Kyiv).
 - Not yet: OPEC+ meets Sunday 29 Nov 2026 on 2027 output (Reuters via
   FinanceFeeds, 25 Nov).
 
